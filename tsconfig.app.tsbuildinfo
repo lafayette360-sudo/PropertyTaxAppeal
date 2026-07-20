@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/pages/PropertyAppealPage.tsx","./src/pages/PropertySalesPage.tsx","./src/services/pdfService.ts","./src/services/propertyService.ts","./src/utils/calculations.ts"],"version":"5.9.3"}
